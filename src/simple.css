@@ -1,0 +1,69 @@
+.simpleWorks .works-canvas{width:min(1380px,96%);color:#181e20}
+.simpleWorks button,.simpleWorks input,.simpleWorks select{font-family:inherit}
+.simpleWorks button,.simpleWorks select{cursor:pointer}
+.listingIntro{margin:clamp(24px,3vw,44px) 0 21px}
+.listingIntro h1{font-size:clamp(28px,3vw,42px);margin:0;line-height:1.22;letter-spacing:-.055em;color:#141617}
+.listingIntro p{font-size:17px;color:#545c60;margin:8px 0}
+.findField,.matchHead,.matchHead span,.matchPanel form,.matchPanel form button,.resultsRow,.resultsRow button,.applied,.applied button,.ideas{display:flex;align-items:center;gap:9px}
+.findField{border-radius:40px;border:1px solid #ced4d5;height:46px;padding:0 18px;color:#657173}
+.findField input,.matchPanel input{min-width:0;flex:1;font-size:16px;border:0;background:transparent;color:#193b3d;outline:none}
+.findField:focus-within,.matchPanel form:focus-within{outline:2px solid #287f87}
+.simpleWorks .workFilter{padding:18px 0 20px;gap:8px}
+.simpleWorks .segment{padding:4px;background:#f0f2f3}
+.simpleWorks .segment button{font-size:15px;height:36px;padding:0 clamp(14px,1.55vw,27px);white-space:nowrap}
+.simpleWorks .segment button[aria-pressed=true]{background:#105e60}
+.simpleWorks .sectorPick{background:white;border:1px solid #bac6c7;border-radius:40px;padding:10px 17px;font-size:15px;color:#172d2e}
+.simpleWorks .subrow{padding-top:0}
+.simpleWorks .subtypes{margin-left:clamp(0px,var(--offset),max(0px,100% - 510px))}
+.matchBox{background:linear-gradient(110deg,#e7f7f6,#e0f3f3);border-radius:14px;color:#134f53}
+.matchHead{border:none;background:none;text-align:left;width:100%;padding:12px 20px;color:#10696c}
+.matchHead strong{font-size:18px;color:#152c2f;letter-spacing:-.04em;word-break:keep-all}
+.matchHead span,.matchPanel form button{background:#11686a;color:white;font-weight:650;font-size:15px;white-space:nowrap;border-radius:9px;padding:11px 16px;margin-left:auto;border:0}
+.matchHead[aria-expanded=true] span svg{transform:rotate(180deg)}
+.matchPanel{padding:8px 22px 24px}
+.matchPanel form{background:white;padding:6px 6px 6px 15px;border-radius:13px}
+.matchPanel form button:disabled{opacity:.55;cursor:default}
+.matchPanel small{display:block;font-size:13px;margin:9px 0;color:#496567}
+.ideas,.applied{flex-wrap:wrap}
+.ideas button,.applied button{color:#1c5c5f;background:#fff;border:1px solid #bcd4d3;font-size:14px;border-radius:22px;padding:8px 13px}
+.matchPanel h3{font-size:17px;margin:20px 0 12px}
+.imageGoals{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.imageGoals button{font-size:15px;font-weight:600;background:white;color:#142f30;overflow:hidden;padding:0 0 10px;border-radius:12px;border:none}
+.imageGoals img{display:block;width:100%;height:clamp(96px,11vw,152px);object-fit:cover;margin-bottom:10px}
+.imageGoals button:is(:hover,[aria-pressed=true]),.ideas button:hover{outline:2px solid #176d70}
+.applied{margin-top:14px;overflow-wrap:anywhere}
+.applied button:last-child{margin-left:auto;border:none}
+.resultsRow{gap:18px;margin:25px 0 18px}
+.resultsRow h2{font-size:24px;margin:0 auto 0 0;letter-spacing:-.045em}
+.resultsRow h2 span,.whyMatch{color:#16676a}
+.resultsRow button,.resultsRow select{font-size:15px;background:none;border:0;color:#182a2d}
+.resultsRow select{padding-left:12px;border-left:1px solid #ccd3d3}
+.simpleWorks .all-work-grid{gap:28px 16px}
+.simpleWorks .all-work-grid .project-card{padding:0;border:0;background:white;text-align:left;display:flex;flex-direction:column;align-items:stretch}
+.simpleWorks .all-work-grid .artwork-photo{border-radius:15px;aspect-ratio:1.42}
+.simpleWorks .all-work-grid .project-card-info{padding:10px 4px 0}
+.simpleWorks .all-work-grid .project-card-title strong{font-size:20px;color:#141718}
+.simpleWorks .all-work-grid .project-card-info p{font-size:15px;color:#61696c;margin:5px 0;text-align:left}
+.whyMatch,.sampleNote{font-size:14px}
+.sampleNote{color:#697679;margin:26px 0}
+@media(max-width:990px){.simpleWorks .segment button{padding:0 10px;font-size:13px}.simpleWorks .works-canvas{width:100%}}
+@media(max-width:760px){
+.simpleWorks .segment{display:grid;grid-template-columns:repeat(3,1fr);width:100%;border-radius:18px}
+.simpleWorks .segment button{padding:0 2px}
+.simpleWorks .sectorPick{padding:6px 12px;font-size:13px}
+.simpleWorks .workFilter{padding:12px 0}
+.matchHead{padding:12px;flex-wrap:wrap}
+.matchHead strong{font-size:15px;flex:1}
+.matchHead span,.matchPanel form button{font-size:13px;padding:10px;gap:3px}
+.matchHead>svg{display:none}
+.matchPanel{padding:6px 12px 16px}
+.imageGoals{grid-template-columns:repeat(2,1fr)}
+.resultsRow{gap:6px;margin:20px 0 14px;flex-wrap:wrap}
+.resultsRow h2{font-size:17px}
+.resultsRow button,.resultsRow select{font-size:12px;gap:4px;padding:2px}
+.simpleWorks .all-work-grid .project-card-title strong{font-size:16px}
+.simpleWorks .all-work-grid .project-card-info p{font-size:13px}
+.listingIntro p{font-size:14px}
+.findField input{font-size:14px}
+}
+@media(max-width:540px){.simpleWorks .all-work-grid{grid-template-columns:1fr}.matchPanel form{flex-wrap:wrap}.matchPanel input{flex-basis:100%;padding:8px 0}}

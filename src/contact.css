@@ -1,0 +1,94 @@
+.singleContact{color:#141e2b;word-break:keep-all;background:white;min-height:100vh;line-height:1.5}
+.singleContact button,.saveHelp button{background:none;border:none;color:inherit;cursor:pointer;padding:0;font:inherit;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.singleContact header,.singleContact form{width:min(936px,92%);margin:auto}
+.singleContact header{display:flex;justify-content:space-between;align-items:center;height:66px}
+.singleContact header img{width:158px;filter:brightness(.25)}
+.singleContact h1,.singleContact p,.singleContact h2{margin:0}
+.contactIntro,.confirmDemo{text-align:center;padding:10px 0 42px}
+.contactIntro b,.confirmDemo svg{color:#125d59;letter-spacing:.06em;font-size:18px}
+.singleContact h1{font-size:clamp(32px,4vw,46px);letter-spacing:-.055em;margin:0 0 6px}
+.singleContact section{padding:24px 46px;border:1px solid #dee4e3;border-radius:18px;margin-bottom:22px}
+.contactTitle{display:flex;align-items:center;gap:18px;margin:0 0 26px -22px}
+.contactTitle>span{display:grid;place-items:center;background:#edf7f5;color:#145c59;border-radius:12px;width:54px;height:54px;flex:none}
+.contactTitle svg{width:28px;height:28px;stroke-width:1.6}
+.contactTitle h2{font-size:25px;letter-spacing:-.04em}
+.contactLine{display:grid;grid-template-columns:175px minmax(0,1fr);align-items:center;margin:11px 0;font-weight:650}
+.contactLine>b{align-self:start;padding-top:10px}
+.designChoices{display:grid;gap:8px}
+.singleContact :is(input:not([type=radio],[type=checkbox]),select,textarea){width:100%;min-width:0;border-radius:10px;padding:10px 16px;background:white;border:1px solid #d7dfde;line-height:1.5;font-family:inherit;font-size:15px;font-weight:400;color:#172531;min-height:44px;resize:vertical}
+.singleContact :focus-visible,.saveHelp :focus-visible{outline:2px solid #287f87;outline-offset:2px}
+.singleContact input:is([type=radio],[type=checkbox]){width:20px;height:20px;flex:none;accent-color:#14675f;margin:0;cursor:pointer}
+.choice{display:flex;align-items:center;gap:16px;border:1px solid #d7dfde;border-radius:10px;padding:10px 19px;cursor:pointer;position:relative}
+.choice:has(select){padding-block:0}
+.choice:has(:checked){border-color:#287f87;background:#edf7f5}
+.singleContact .choice select{background:transparent;border:none;font-weight:650;appearance:none;cursor:pointer;padding-left:0}
+.choice svg{position:absolute;right:15px;pointer-events:none}
+.singleContact small,.savePop small{display:block;color:#586269;font-size:14px;font-weight:400;margin-top:3px}
+.singleContact em{font-weight:400;font-style:normal;font-size:15px}
+.extraInfo{border-top:1px solid #e4e8e7;margin-top:22px;padding-top:16px}
+.extraInfo summary{list-style:none;display:flex;justify-content:space-between;cursor:pointer;font-size:19px;font-weight:700}
+.extraInfo summary::-webkit-details-marker{display:none}
+.extraInfo[open] summary svg,.privacy button[aria-expanded=true] svg{transform:rotate(180deg)}
+.privacy{background:#f6f8f8;border-radius:12px;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:28px -22px 0}
+.privacy label{display:flex;align-items:center;gap:18px;font-weight:650;cursor:pointer}
+.privacy button,.privacy p{font-size:14px}
+.singleContact .sendContact,.confirmDemo button{background:#09544f;border-radius:14px;color:white;padding:14px 30px;font-weight:700;font-size:20px;width:100%}
+.confirmDemo button{width:auto;margin-top:32px}
+.singleContact .sendContact:hover{background:var(--deep)}
+.singleContact footer,.singleContact footer b{display:flex;align-items:center;justify-content:center;gap:10px}
+.singleContact footer{font-size:14px;color:#525d65;padding:24px 0 54px;flex-wrap:wrap}
+.singleContact footer b{color:#115651;margin-right:12px}
+.saveHelp{position:relative;display:inline-flex}
+.saveHelp>button{height:24px;width:24px;border:1px solid var(--primary);color:var(--deep);border-radius:50%;font-size:15px}
+.saveHelp>button:is(:hover,[aria-expanded=true]){color:white;background:var(--deep)}
+.savePop{position:absolute;top:100%;left:-95px;z-index:10;width:min(275px,78vw);padding-top:9px;line-height:1.5;white-space:normal;word-break:keep-all}
+.savePop>span{display:block;background:white;border:1px solid #dde4e2;border-radius:14px;box-shadow:0 10px 30px #123c4024;padding:18px;font-size:15px}
+.savePop small{font-size:13px;margin:6px 0 14px}
+.savePop a{display:flex;justify-content:center;align-items:center;gap:8px;color:white;background:var(--deep);padding:10px;border-radius:8px;font-size:14px}
+@media(max-width:700px){
+.singleContact section{padding:18px 15px}.singleContact header img{width:120px}.singleContact p{font-size:14px}.contactIntro{padding-bottom:24px}.contactTitle{margin:0 0 19px;gap:10px}.contactTitle h2{font-size:21px}.contactTitle>span{width:42px;height:42px}.contactLine{grid-template-columns:1fr;gap:7px}.privacy{margin:18px 0 0;padding:14px;font-size:14px}.privacy button{margin-left:auto}.singleContact footer{text-align:center}.singleContact input,.singleContact select{font-size:16px!important}.saved-panel-heading{flex-wrap:wrap}.savePop{left:-120px}.choice{padding-inline:12px;gap:10px}}
+
+.singleContact{min-height:0;font-size:13px;letter-spacing:-.02em}
+.singleContact form{width:min(1120px,94%);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;align-items:start}
+.contactIntro,.singleContact .sendContact,.singleContact footer{grid-column:1/-1}
+.contactIntro{padding:24px 0 6px}
+.contactIntro b{font-size:11px;letter-spacing:.12em}
+.singleContact h1{font-size:29px;margin:3px 0 5px;line-height:1.25}
+.singleContact p{font-size:13px;color:#536364}
+.singleContact section{padding:20px 22px;border-radius:14px;margin:0;align-self:stretch;min-width:0}
+.contactTitle{margin:0 0 16px;gap:12px}
+.contactTitle h2{font-size:18px}
+.contactTitle>span{height:40px;width:40px;border-radius:10px}
+.contactTitle svg{width:22px;height:22px}
+.contactTitle p,.singleContact small,.privacy button,.privacy p,.singleContact footer{font-size:12px}
+.contactLine{grid-template-columns:100px minmax(0,1fr);margin:8px 0;gap:6px}
+.singleContact :is(input:not([type=radio],[type=checkbox]),select,textarea){font-size:13px;min-height:38px;padding:7px 10px;border-radius:8px}
+.singleContact input:is([type=radio],[type=checkbox]){width:16px;height:16px}
+.singleContact .choice select{padding-left:0}
+.choice{padding:7px 12px;gap:10px}
+.choice:has(select){padding-block:0}
+.singleContact small{margin-top:1px}
+.extraInfo{margin-top:16px;padding-top:12px}
+.extraInfo summary{font-size:15px}
+.extraInfo summary svg{width:18px}
+.singleContact em{font-size:12px}
+.privacy{margin:14px 0 0;padding:12px;gap:6px;font-size:13px}
+.privacy label{gap:10px}
+.privacy button{margin-left:auto}
+.singleContact .sendContact,.confirmDemo button{width:min(100%,350px);justify-self:center;padding:12px;font-size:15px;border-radius:9px;background:var(--deep)}
+.singleContact footer{padding:0 0 24px;gap:6px}
+@media(max-width:900px){
+.singleContact form{grid-template-columns:1fr;max-width:660px;gap:12px}
+.singleContact section{padding:14px 16px}
+.contactIntro{padding:16px 0 3px}
+.singleContact h1{font-size:26px}
+.contactTitle{margin-bottom:10px}
+}
+@media(max-width:540px){
+.singleContact form{width:calc(100% - 28px)}
+.contactLine{grid-template-columns:1fr;gap:4px}
+.contactLine>b{padding:0}
+.contactTitle h2{font-size:17px}
+.singleContact .sendContact{width:100%}
+.contactIntro p{font-size:12px}
+}

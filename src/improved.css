@@ -1,0 +1,71 @@
+.detail-header nav .header-bookmark{width:auto;gap:7px;white-space:nowrap;padding-right:14px}
+.header-bookmark .heartBadge{top:calc(50% - 19px);right:-5px}
+.smartToggle{white-space:nowrap}
+.works-screen .workFilter{padding-bottom:4px}
+.works-screen .facets{margin:12px 0}
+.saved-panel-heading,.saved-panel-actions{flex-wrap:wrap;gap:10px}
+.saved-panel-actions button{height:40px;font-size:14px;border-radius:22px;padding:0 16px}
+.saved-panel-actions .askSelected,.saved-panel-actions .startAsk{color:white;background:#176d70;border-color:#176d70}
+.saved-panel-actions .askSelected:enabled:hover,.saved-panel-actions .startAsk:hover{background:#104d51}
+.saved-card-image{cursor:pointer}
+.singleContact .refs{background:#edf7f5;margin:0 0 16px;padding:13px 16px;color:#185c60;border-radius:10px;line-height:1.65;font-size:14px}
+.guidePage{max-width:1040px;width:90%;margin:54px auto 88px;color:#163334;word-break:keep-all;line-height:1.65}
+.guidePage h1{font-size:clamp(32px,4vw,48px);letter-spacing:-.05em;margin:0}
+.guidePage h2{margin:44px 0 18px;font-size:25px}
+.guidePage h3{font-size:20px;margin:0}
+.guidePage p{color:#526667;margin:7px 0 12px}
+.guidePage ol{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;padding:24px 12px;background:#edf6f5;border-radius:16px;margin-bottom:8px}
+.guidePage li{padding:4px 18px;font-size:17px;font-weight:650;border-left:1px solid #cbdedb}
+.guidePage li:first-child{border:0}
+.guidePage small{color:#526667}
+.guidePage li small{display:block;color:#166e72;margin-bottom:6px}
+.guideTopics{display:grid;grid-template-columns:1fr 1fr;gap:24px 44px;margin-top:40px}
+.guideTopics section{border-top:1px solid #cedbd9;padding-top:19px}
+.guidePage details{border-bottom:1px solid #dce4e3}
+.guidePage summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;padding:17px 0}
+.guidePage details[open] svg{transform:rotate(180deg)}
+.guideLinks{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:42px 0}
+.guideLinks>*{border:1px solid #176d70;border-radius:30px;display:inline-flex;align-items:center;gap:8px;color:#176d70;padding:12px 20px;font:inherit;font-weight:bold;text-decoration:none;cursor:pointer}
+.guideLinks button{background:#176d70;color:white}
+.empty-results button+button{margin-left:10px}
+@media(max-width:1020px){
+.detail-header nav{gap:16px}.detail-header nav .folderText{display:none}
+.works-screen .segment{max-width:100%;overflow:auto}
+.works-screen .segment button{white-space:nowrap;padding:0 11px;font-size:13px}
+.works-screen .segment svg{display:none}
+}
+@media(max-width:760px){
+.detail-header .detail-brand-label{display:none}
+.detail-header nav{gap:9px}
+.detail-header nav button{white-space:nowrap;font-size:12px}
+.detail-header nav .header-bookmark{padding-right:3px}
+.detail-header .miricanvas-logo{width:92px}
+.guidePage ol,.guideTopics{grid-template-columns:1fr;gap:12px}
+.guidePage li{border:none;display:flex;gap:15px}
+.works-screen .segment{display:flex;flex-wrap:wrap;border-radius:16px;gap:2px}
+.works-screen .segment button{height:34px}
+.works-screen .recommend-summary{flex-wrap:wrap;gap:12px}
+.saved-panel-actions button{font-size:12px;padding:0 11px}
+}
+@media(max-width:430px){
+.detail-header{flex-wrap:wrap;height:auto!important;padding:14px 15px 0!important;gap:6px}
+.detail-header nav{width:100%;height:44px;justify-content:space-between}
+.detail-header nav .folderText{display:inline;font-size:11px}
+.detail-header nav .header-bookmark{padding-right:8px;gap:3px}
+.works-screen .smartToggle{font-size:12px;padding:0 8px;gap:4px}
+}
+.quickTile{position:relative;min-width:0}
+.quickTile .project-card{display:block;width:100%;height:100%;cursor:pointer}
+.quickBtns{display:flex;gap:6px;position:absolute;right:10px;top:10px;transition:opacity .16s}
+.quickBtns button{display:grid;place-items:center;border:1px solid #dae5e5;background:white;color:#174347;width:36px;height:36px;border-radius:50%;padding:0;cursor:pointer;box-shadow:0 2px 7px #00292f22}
+.quickBtns button:hover,.quickBtns button[aria-pressed=true]{background:#176d70;color:white;border-color:#176d70}
+.quickNotice{position:absolute;top:53px;right:10px;background:#173839;color:white;font-size:13px;padding:7px 12px;border-radius:10px;pointer-events:none}
+@media(hover:hover) and (pointer:fine){.quickTile:not(:hover):not(:focus-within) .quickBtns:not(:has([aria-pressed=true])){opacity:0}}
+.quickSelect{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0;padding:14px 16px;background:#edf7f6;color:#195a5e;font-size:14px;border-radius:10px}
+.quickSelect label{display:flex;align-items:center;gap:7px;font-weight:650;cursor:pointer}
+.quickSelect input{accent-color:#176d70;width:18px;height:18px;margin:0}
+.quickSelect button{margin-left:auto;background:none;border:none;text-decoration:underline;cursor:pointer;color:inherit}
+.saved-grid .saved-checkbox{display:grid;width:28px;height:28px;place-items:center;border-radius:7px;cursor:pointer}
+.saved-grid .saved-checkbox.is-checked{background:#176d70;color:#fff}
+.saved-card.is-selected{outline:2px solid #176d70;border-radius:10px;outline-offset:3px}
+@media(max-width:600px){.quickBtns{right:5px;top:5px;gap:4px}.quickSelect{font-size:12px;gap:9px}}
